@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#lista-pokemon {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 10px;
+  border-radius: 8px;
+  width: 150px;
+  text-align: center;
+}
+
+/* Bordas diferentes por tipo */
+.planta {
+  border: 3px solid green;
+  background-color: #e6ffe6;
+}
+
+.fogo {
+  border: 3px solid red;
+  background-color: #ffe6e6;
+}
+
+.agua {
+  border: 3px solid blue;
+  background-color: #e6f0ff;
+}
+
+.eletrico {
+  border: 3px solid gold;
+  background-color: #fff9d6;
+}
